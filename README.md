@@ -53,8 +53,3 @@ The **TCP Counters Agent** program connects to the TCP Counters Central server a
 **Note:**
 
 * Ensure that the protocol or message format used between the Central and Agent programs is consistent and independent of the display (view) layer.
-
-If you want, I can also:
-
-* tighten the wording further for an **assignment handout**, or
-* normalize error messages into a strict protocol spec (great for intern exercises).
